@@ -6,7 +6,7 @@
 
 <img src="./assets/route-about.svg" height="34" alt="/about" />
 
-<img src="./assets/about.svg" width="100%" alt="Software Engineer at Perfect Flight. Degree in Systems Analysis and Development. Focus: APIs, geospatial data and applied AI." />
+<img src="./assets/about.svg" width="100%" alt="Software Engineer at Perfect Flight. Degree in Systems Analysis and Development. Focus: APIs, Geospatial data and Applied AI." />
 
 <img src="./assets/route-stack.svg" height="34" alt="/stack" />
 
@@ -39,7 +39,7 @@
 
 <img src="./assets/route-flow.svg" height="34" alt="/flow" />
 
-<img src="./assets/flow.svg" width="100%" alt="Client with React, API with NestJS and GraphQL, events on AWS, data on PostgreSQL and Redis, AI with Python. Tested and observed." />
+<img src="./assets/flow.svg" width="100%" alt="Client with React, API with NestJS and GraphQL, Events on AWS, Data on PostgreSQL and Redis, AI with Python. Tested and observed." />
 
 <img src="./assets/route-activity.svg" height="34" alt="/activity" />
 
