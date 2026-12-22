@@ -18,12 +18,11 @@ jobs:
 
       - name: Draw header from the contribution graph
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LOGIN: ${{ github.repository_owner }}
         run: |
           mkdir dist
-          gh api graphql -f login="$LOGIN" -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{weeks{contributionDays{weekday contributionLevel}}}}}}' > calendar.json
-          python3 scripts/header.py calendar.json dist/header.svg
+          curl -sSf "https://github.com/users/$LOGIN/contributions" -o calendar.html
+          python3 scripts/header.py calendar.html dist/header.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

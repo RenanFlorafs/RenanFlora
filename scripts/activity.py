@@ -13,7 +13,7 @@ def count(query):
 
 def main():
     login, today = 'RenanFlorafs', datetime.date.today()
-    period = f'{today.year}-01-01..{today.isoformat()}'
+    period = f'{today - datetime.timedelta(days=365)}..{today}'
     tiles = [
         ('commits', count(('commits', f'author:{login} author-date:{period}')), CYAN),
         ('pull requests opened', count(('issues', f'type:pr author:{login} created:{period}')), CYAN),
@@ -23,10 +23,10 @@ def main():
     for index, (label, value, color) in enumerate(tiles):
         x = 142 + index * 283
         body += f'<g text-anchor="middle">{text(x, 80, f"{value:,}", 46, color, SANS, 700)}{text(x, 110, label, 13, MUTED, MONO)}</g>'
-    note = f'{today.year} · public and private repositories · updated {today:%b %Y}'
+    note = f'last 12 months · public and private repositories · updated {today:%b %Y}'
     body += f'<path d="M24 132H826" stroke="{LINE}"/><g text-anchor="middle">{text(425, 155, note, 11.5, MUTED, MONO)}</g>'
     summary = ', '.join(f'{value} {label}' for label, value, _ in tiles)
-    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 170" width="850" height="170" role="img" aria-label="{today.year}: {summary}">{body}</svg>'
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 170" width="850" height="170" role="img" aria-label="Last 12 months: {summary}">{body}</svg>'
     (Path(__file__).parent.parent / 'assets' / 'activity.svg').write_text(svg)
 
 

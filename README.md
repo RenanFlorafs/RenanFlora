@@ -43,7 +43,7 @@
 
 <img src="./assets/route-activity.svg" height="34" alt="/activity" />
 
-<img src="./assets/activity.svg" width="100%" alt="2026: 883 commits, 258 pull requests opened, 221 pull requests reviewed" />
+<img src="./assets/activity.svg" width="100%" alt="Last 12 months: 903 commits, 265 pull requests opened, 221 pull requests reviewed" />
 
 <img src="./assets/route-connect.svg" height="34" alt="/connect" />
 
